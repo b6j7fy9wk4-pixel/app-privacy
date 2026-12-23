@@ -46,7 +46,7 @@ nav a{color:var(--gold)}
     <li>أقساط المشترك ومواعيدها وما دفعه منها، ودوره في القبض والمبلغ وما تسلّمه.</li>
   </ul>
   <p>يحتوي كل سجل على بيانات مشترك واحد فقط. لا يستطيع أحد قراءة هذه البيانات إلا من يملك الرمز، ولا يمكن تعديلها إلا من هاتف المؤسس. يُستخدم «دخول مجهول» من Firebase Authentication لتمييز هاتف المؤسس دون اسم أو بريد. لا نبيع هذه البيانات ولا نشاركها مع أي طرف ثالث غير Google بصفتها مزوّد الخدمة.</p>
-  <p>عندما يُنهي المؤسس الجمعية، يحتفظ هاتف المشترك بتقرير نهائي، وتُحذف البيانات من الخادم تلقائيًا بعد نحو 30 يومًا. وتحمل كل بيانات على الخادم تاريخ انتهاء يحذفها الخادم بنفسه، حتى لو حذف المؤسس التطبيق: بعد نحو 30 يومًا من إنهاء الجمعية، أو بعد 90 يومًا من آخر دور فيها. وعندما يحذف المؤسس مشتركًا أو جمعية، تُحذف بياناته من الخادم عند أول اتصال لهاتف المؤسس بالإنترنت.</p>
+  <p>عندما يُنهي المؤسس الجمعية، يحتفظ هاتف المشترك بتقرير نهائي، وتُحذف البيانات من الخادم بعد نحو 30 يومًا. وعندما يحذف المؤسس مشتركًا أو جمعية، تُحذف بياناته من الخادم عند أول اتصال لهاتف المؤسس بالإنترنت.</p>
 
   <h2>التذكير بالأقساط</h2>
   <p>يحسب التطبيق مواعيد التذكير على هاتف المشترك ويعرضها كإشعارات محلية، ولا يرسل شيئًا لأي خادم لهذا الغرض.</p>
@@ -89,7 +89,7 @@ nav a{color:var(--gold)}
     <li>The member's installments, due dates and payments, and their payout turn, amount and what they received.</li>
   </ul>
   <p>Each record holds one member's data only. Only someone holding the code can read it, and only the founder's phone can change it. Firebase Anonymous Authentication identifies the founder's phone without a name or email. We do not sell this data or share it with anyone other than Google as the service provider.</p>
-  <p>When the founder closes the circle, the member's phone keeps a final report and the data is deleted from the server automatically after about 30 days. All data on the server carries an expiry date and the server deletes it by itself, even if the founder uninstalls the app: about 30 days after the circle is closed, or 90 days after its last round. When the founder removes a member or a circle, its data is deleted from the server the next time the founder's phone is online.</p>
+  <p>When the founder closes the circle, the member's phone keeps a final report and the data is deleted from the server after about 30 days. When the founder removes a member or a circle, its data is deleted from the server the next time the founder's phone is online.</p>
 
   <h3>Installment reminders</h3>
   <p>Reminders are calculated on the member's phone and shown as local notifications; nothing is sent to a server for them.</p>
