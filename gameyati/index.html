@@ -33,26 +33,26 @@ nav a{color:var(--gold)}
   <p class="muted">آخر تحديث: 23 ديسمبر 2026</p>
 
   <h2>باختصار</h2>
-  <p>«جمعيتي» تطبيق لتنظيم الجمعيات (الادخار الدوري). بيانات جمعياتك محفوظة على هاتفك. لا نطلب إنشاء حساب، ولا يحتوي التطبيق على إعلانات ولا أدوات تتبّع أو تحليلات. الاستثناء الوحيد: عندما يدعو مؤسس الجمعية مشتركًا ليتابع بياناته، تُحفظ بيانات هذا المشترك وحده على خادم Google Firebase كما هو موضّح أدناه.</p>
+  <p>«جمعيتي» تطبيق لتنظيم الجمعيات (الادخار الدوري). بيانات جمعياتك محفوظة على هاتفك. لا نطلب إنشاء حساب، ولا يحتوي التطبيق على إعلانات ولا أدوات تتبّع أو تحليلات. الاستثناء الوحيد: ليتمكن كل مشترك من متابعة بياناته، تُحفظ بيانات كل مشترك على خادم Google Firebase كما هو موضّح أدناه.</p>
 
   <h2>البيانات على هاتفك</h2>
   <p>الجمعيات والمشتركون وأرقام هواتفهم والأقساط والمدفوعات وأدوار الاستلام التي تدخلها تُحفظ في قاعدة بيانات داخل التطبيق على هاتفك. إذا كان النسخ الاحتياطي مفعّلًا في هاتفك، فقد تُنسخ ضمن نسختك الاحتياطية على حساب Google أو iCloud، وأنت من يتحكم في ذلك من إعدادات الهاتف.</p>
 
   <h2>مشاركة البيانات مع المشتركين</h2>
-  <p>عندما يضغط المؤسس «دعوة المشترك»، يُنشئ التطبيق كودًا عشوائيًا خاصًا بهذا المشترك، ويرفع إلى خدمة Google Firebase (قاعدة بيانات Cloud Firestore، في أوروبا) البيانات التي تخصّه فقط:</p>
+  <p>عندما يضيف المؤسس مشتركًا إلى جمعية قائمة، يُنشئ التطبيق رمزًا عشوائيًا خاصًا بهذا المشترك، ويرفع إلى خدمة Google Firebase (قاعدة بيانات Cloud Firestore، في أوروبا)، عند اتصال هاتف المؤسس بالإنترنت، البيانات التي تخصّه فقط:</p>
   <ul>
     <li>اسم الجمعية وعملتها ومدتها وقيمة القسط وعدد المشتركين.</li>
     <li>اسم المشترك ورقم هاتفه كما سجّله المؤسس.</li>
     <li>أقساط المشترك ومواعيدها وما دفعه منها، ودوره في القبض والمبلغ وما تسلّمه.</li>
   </ul>
-  <p>لا تُرفع بيانات أي مشترك آخر. لا يستطيع أحد قراءة هذه البيانات إلا من يملك الكود، ولا يمكن تعديلها إلا من هاتف المؤسس. يُستخدم «دخول مجهول» من Firebase Authentication لتمييز هاتف المؤسس دون اسم أو بريد. لا نبيع هذه البيانات ولا نشاركها مع أي طرف ثالث غير Google بصفتها مزوّد الخدمة.</p>
+  <p>يحتوي كل سجل على بيانات مشترك واحد فقط. لا يستطيع أحد قراءة هذه البيانات إلا من يملك الرمز، ولا يمكن تعديلها إلا من هاتف المؤسس. يُستخدم «دخول مجهول» من Firebase Authentication لتمييز هاتف المؤسس دون اسم أو بريد. لا نبيع هذه البيانات ولا نشاركها مع أي طرف ثالث غير Google بصفتها مزوّد الخدمة.</p>
   <p>عندما يُنهي المؤسس الجمعية، يحتفظ هاتف المشترك بتقرير نهائي، وتُحذف البيانات من الخادم بعد نحو 30 يومًا. وعندما يحذف المؤسس مشتركًا أو جمعية، تُحذف بياناته من الخادم عند أول اتصال لهاتف المؤسس بالإنترنت.</p>
 
   <h2>التذكير بالأقساط</h2>
   <p>يحسب التطبيق مواعيد التذكير على هاتف المشترك ويعرضها كإشعارات محلية، ولا يرسل شيئًا لأي خادم لهذا الغرض.</p>
 
-  <h2>الواتساب والمشاركة</h2>
-  <p>عند إرسال الدعوة يفتح التطبيق واتساب أو قائمة المشاركة برسالة جاهزة، وأنت من يقرر إرسالها.</p>
+  <h2>واتساب والرسائل النصية</h2>
+  <p>عند مشاركة الرمز يفتح التطبيق واتساب أو تطبيق الرسائل برسالة جاهزة، وأنت من يختار المستلم ويقرر الإرسال.</p>
 
   <h2>حذف البيانات</h2>
   <ul>
@@ -76,26 +76,26 @@ nav a{color:var(--gold)}
   <p class="muted">Last updated: December 23, 2026</p>
 
   <h3>In short</h3>
-  <p>Gameyati helps organize rotating savings circles. Your circles are stored on your phone. There is no account to create, no ads, no tracking and no analytics. The only exception: when a circle's founder invites a member to follow their data, that member's data alone is stored on Google Firebase, as described below.</p>
+  <p>Gameyati helps organize rotating savings circles. Your circles are stored on your phone. There is no account to create, no ads, no tracking and no analytics. The only exception: so that each member can follow their own data, each member's data is stored on Google Firebase, as described below.</p>
 
   <h3>Data on your phone</h3>
   <p>Circles, members and their phone numbers, installments, payments and payout turns are stored in a database inside the app on your phone. If backup is turned on for your phone, it may be included in your Google or iCloud backup, which you control in your phone's settings.</p>
 
   <h3>Sharing with members</h3>
-  <p>When the founder taps "Invite member", the app creates a random code for that member and uploads to Google Firebase (Cloud Firestore, hosted in Europe) only the data about that member:</p>
+  <p>When the founder adds a member to a running circle, the app creates a random code for that member and, once the founder's phone is online, uploads to Google Firebase (Cloud Firestore, hosted in Europe) only the data about that member:</p>
   <ul>
     <li>The circle's name, currency, dates, installment amount and number of members.</li>
     <li>The member's name and phone number as entered by the founder.</li>
     <li>The member's installments, due dates and payments, and their payout turn, amount and what they received.</li>
   </ul>
-  <p>No other member's data is uploaded. Only someone holding the code can read it, and only the founder's phone can change it. Firebase Anonymous Authentication identifies the founder's phone without a name or email. We do not sell this data or share it with anyone other than Google as the service provider.</p>
+  <p>Each record holds one member's data only. Only someone holding the code can read it, and only the founder's phone can change it. Firebase Anonymous Authentication identifies the founder's phone without a name or email. We do not sell this data or share it with anyone other than Google as the service provider.</p>
   <p>When the founder closes the circle, the member's phone keeps a final report and the data is deleted from the server after about 30 days. When the founder removes a member or a circle, its data is deleted from the server the next time the founder's phone is online.</p>
 
   <h3>Installment reminders</h3>
   <p>Reminders are calculated on the member's phone and shown as local notifications; nothing is sent to a server for them.</p>
 
-  <h3>WhatsApp and sharing</h3>
-  <p>Sending an invite opens WhatsApp or your share sheet with a ready message; you decide whether to send it.</p>
+  <h3>WhatsApp and text messages</h3>
+  <p>Sharing a code opens WhatsApp or your messages app with a ready message; you choose the recipient and decide whether to send it.</p>
 
   <h3>Deleting data</h3>
   <ul>
